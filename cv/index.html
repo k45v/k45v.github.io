@@ -7,7 +7,6 @@
     
     <!-- Website verification -->
     <meta name="google-site-verification" content="xRlThgNzCzfRY8XKsahsru2gLV-Cc284pbsdHHnr2oY">
-<meta name="msvalidate.01" content="">
 <!-- Avoid warning on Google Chrome
         Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.
         see https://stackoverflow.com/a/75119417
@@ -18,10 +17,44 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>cv | Saurav  Kumar</title>
-    <meta name="author" content="Saurav  Kumar">
-    <meta name="description" content="Last updated March 10, 2023">
-    <meta name="keywords" content="jekyll, jekyll-theme, academic-website, portfolio-website">
+<title>cv | Saurav Kumar</title>
+    <meta name="author" content="Saurav Kumar">
+    <meta name="description" content="Last updated November 2026">
+    <meta name="keywords" content="systems software, embedded systems, on-device platforms, robotics, sensing and control, hardware software co-design, firmware">
+
+    <!-- OpenGraph -->
+    <meta property="og:site_name" content="Saurav Kumar">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="cv | Saurav Kumar">
+    <meta property="og:url" content="https://k45v.github.io/cv/">
+    <meta property="og:description" content="Last updated November 2026">
+    <meta property="og:image" content="https://k45v.github.io/assets/img/prof_pic.jpeg">
+    <meta property="og:locale" content="en">
+
+    <!-- Twitter card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="cv | Saurav Kumar">
+    <meta name="twitter:description" content="Last updated November 2026">
+    <meta name="twitter:image" content="https://k45v.github.io/assets/img/prof_pic.jpeg">
+    
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+      {
+        "author":
+        {
+          "@type": "Person",
+          "name": "Saurav Kumar"
+        },
+        "url": "https://k45v.github.io/cv/",
+        "@type": "WebSite",
+        "description":"Last updated November 2026",
+        "headline":"cv",
+        "sameAs": ["https://www.linkedin.com/in/linkkumar","https://www.goodreads.com/k45v"],
+        "name": "Saurav Kumar",
+        "@context": "https://schema.org"
+      }
+    </script>
 
 
     <!-- Bootstrap & MDB -->
@@ -117,35 +150,77 @@
 
           <header class="post-header">
             <h1 class="post-title">Saurav Kumar's CV
-              <a href="/assets/pdf/cv.pdf" target="_blank" rel="noopener noreferrer" class="float-right">
+              <a href="/assets/pdf/cv.pdf" target="_blank" rel="noopener noreferrer" class="float-right" title="Download CV (PDF)" aria-label="Download CV (PDF)">
               <i class="fas fa-file-pdf"></i></a>
 </h1>
-            <p class="post-description"><em>Last updated March 10, 2023</em></p>
+            <p class="post-description"><em>Last updated November 2026</em></p>
           </header>
 
           <article>
             <div class="cv">
               
                 <div class="card mt-3 p-3">
-                  <h3 class="card-title font-weight-medium"></h3>
+                  <h3 class="card-title font-weight-medium">Summary</h3>
                   <div>
                   
-                    I am a systems software engineer who finds joy in bringing research ideas to production and solving relatable, real-world problems. My journey has spanned the consumer electronics, avionics, and automotive industries. Along the way, I’ve had the opportunity to touch the lives of billions of people through my work at Apple, Facebook, and Google.
+                    Systems technical leader with 14+ years of experience across silicon, OS, and firmware for physical devices at scale: Apple's 1B+ devices (iPhone to HomePod), Google Pixel silicon, Meta Reality Labs, and a UAV autopilot. I enjoy bringing research and 0-to-1 platforms to production; I set multi-year technical direction, align research, hardware, and software teams from concept to launch, and stay hands-on in code, performance data, and AI-assisted workflows. My background spans constrained-hardware systems, embedded sensing and control, HW/SW co-design, and secure on-device platforms.
                   
                   </div>
                 </div>
               
                 <div class="card mt-3 p-3">
-                  <h3 class="card-title font-weight-medium">Professional Experience</h3>
+                  <h3 class="card-title font-weight-medium">Core Expertise</h3>
                   <div>
                   
-                   <ul class="card-text font-weight-light list-group list-group-flush">
+                    <table class="table table-sm table-borderless table-responsive">
+    
+      <tr>
+        <td class="p-1 pr-3 font-weight-bold align-top" style="white-space: nowrap; width: 1%;"><b>System software</b></td>
+        <td class="p-1 pl-2 font-weight-light text">OS kernels (XNU, L4, Linux), embedded OS, firmware, device drivers, IPC and shared memory, boot/shutdown and OTA/restore flows</td>
+      </tr>
+    
+      <tr>
+        <td class="p-1 pr-3 font-weight-bold align-top" style="white-space: nowrap; width: 1%;"><b>Sensing &amp; control</b></td>
+        <td class="p-1 pl-2 font-weight-light text">INS sensor front end for GPS/INS fusion (MEMS IMU, magnetometer, pressure, altimeter), calibration, filtering; PID/fuzzy control, DO-178C-compliant code gen, MIL/SIL/HIL; DAQ</td>
+      </tr>
+    
+      <tr>
+        <td class="p-1 pr-3 font-weight-bold align-top" style="white-space: nowrap; width: 1%;"><b>Compute &amp; perf.</b></td>
+        <td class="p-1 pl-2 font-weight-light text">Custom silicon (secure storage IC); heterogeneous SoCs (AP, co-processors, accelerators); ARM (Apple A9–A10/S2, Snapdragon, Cortex-A8/NEON, Cortex-A32), PowerPC MPC555; profiling (perf, PMU), latency/memory tuning, CUDA, OpenMP, LLVM</td>
+      </tr>
+    
+      <tr>
+        <td class="p-1 pr-3 font-weight-bold align-top" style="white-space: nowrap; width: 1%;"><b>AI-assisted eng.</b></td>
+        <td class="p-1 pl-2 font-weight-light text">LLM/agentic workflows for microarchitecture-spec and kernel code review and multi-year codebase analysis; rapid prototyping; cross-org technical roadmaps</td>
+      </tr>
+    
+      <tr>
+        <td class="p-1 pr-3 font-weight-bold align-top" style="white-space: nowrap; width: 1%;"><b>Security &amp; identity</b></td>
+        <td class="p-1 pl-2 font-weight-light text">Hardware roots of trust, secure enclaves, multi-user anti-replay storage, key provisioning, hardware-enforced isolation, cross-core SoC threat modeling</td>
+      </tr>
+    
+      <tr>
+        <td class="p-1 pr-3 font-weight-bold align-top" style="white-space: nowrap; width: 1%;"><b>Languages &amp; buses</b></td>
+        <td class="p-1 pl-2 font-weight-light text">C, C++, Python, ARM assembly, MATLAB/Simulink/Stateflow; CAN, SPI, I²C, UART</td>
+      </tr>
+    
+</table>
+
+                  
+                  </div>
+                </div>
+              
+                <div class="card mt-3 p-3">
+                  <h3 class="card-title font-weight-medium">Experience</h3>
+                  <div>
+                  
+                    <ul class="card-text font-weight-light list-group list-group-flush">
     
       <li class="list-group-item">
         <div class="row">
-          <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
             
-              <strong>Google</strong>, Mountain View<br>
+              <strong>Google</strong>, Mountain View, CA<br>
             
             
               <strong>Software Engineering Manager</strong>
@@ -153,7 +228,7 @@
             
           </div>
           
-            <div class="col-xs-2 cl-sm-2 col-md-2 text-center" style="width: 75px;">
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
               <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
                 Jul 2022–Present
               </span>
@@ -162,84 +237,32 @@
         </div>
 
         
+          <p class="mt-2 mb-2 text-muted">Lead a 0-to-1 security-focused technology effort and team building platform software at the HW/SW boundary of Pixel SoCs.</p>
         
         
-      </li>
-    
-      <li class="list-group-item">
-        <div class="row">
-          <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
+          <ul class="items mt-2 mb-1">
             
-              <strong>Facebook Reality Labs</strong>, Burlingame<br>
-            
-            
-              <strong>Staff Software Engineer</strong>
-              <br>
-            
-          </div>
-          
-            <div class="col-xs-2 cl-sm-2 col-md-2 text-center" style="width: 75px;">
-              <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
-                Jan 2021–Jul 2022
-              </span>
-            </div>
-          
-        </div>
-
-        
-        <br>I joined Facebook during the COVID-19 pandemic to explore the AR/VR landscape. During my time there, I helped to set technical direction for the Android Service Foundations team and investigated ways to reduce memory footprint, improve security, and developer experience. I also wrote a proposal for architecting and deploying a new operating system.
-        
-        
-        
-      </li>
-    
-      <li class="list-group-item">
-        <div class="row">
-          <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
-            
-              <strong>Apple</strong>, Cupertino<br>
-            
-            
-              <strong>Senior Software Engineer</strong>
-              <br>
-            
-          </div>
-          
-            <div class="col-xs-2 cl-sm-2 col-md-2 text-center" style="width: 75px;">
-              <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
-                Feb 2014–Jan 2021
-              </span>
-            </div>
-          
-        </div>
-
-        
-        <br>I was a part of the Core OS group at Apple, where I worked on the OS, kernel (xnu, L4), userspace utilities, security, applied cryptography, performance, memory, power management, device drivers, testing, tooling, and triage. My work catered to an ecosystem of over one billion devices, including the iPhone, iPad, Mac, Apple TV, Apple Watch, and HomePod
-        
-        
-          <ul class="items">
-            <br>
-              <li>
+              <li class="mb-1">
                 
-                  <span class="item">I architected and led a 7+ people, 5+ team XFN effort to deploy a state-of-the-art, <a href="https://support.apple.com/guide/security/volume-encryption-with-filevault-sec4c6dc1b6e/1/web/1" rel="external nofollow noopener" target="_blank">scalable</a>, fault-tolerant, multi-user, multi-OS anti-replay software stack. The service runs on the <a href="https://support.apple.com/guide/security/secure-enclave-sec59b0b31ff/1/web/1" rel="external nofollow noopener" target="_blank">Secure Enclave</a> (secure coprocessor) and the main application processor, and provides replay protection to all user data, including biometrics and Apple Pay data. I revised the iOS boot, shutdown, and restore (tethered/OTA) flows to be able to migrate to the new setup, and integrated cryptographic effacement with the <a href="https://support.apple.com/guide/personal-safety/how-to-erase-all-content-and-settings-ips4603248a8/web" rel="external nofollow noopener" target="_blank">“Erase All Content and Settings”</a> path.</span>
+                  <span class="item"><strong>Set multi-year technical direction:</strong> authored the three-year roadmap for a 0-to-1 security-focused technology effort; aligned firmware, verification, and simulator teams in Mountain View and Bangalore and defined the process to open-source a subset of the work.</span>
                 
               </li>
-            <br>
-              <li>
+            
+              <li class="mb-1">
                 
-                  <span class="item">I lobbied to address a physical attack vector by introducing a novel secure storage IC. Once this was approved, I worked with the Silicon Engineering Group on the architecture, interface definition, and security of the IC and its revision. I then led a team of three to deliver the device drivers, wear leveling, and factory test support, bringing this idea to production.</span>
-                
-              </li>
-            <br>
-              <li>
-                
-                  <span class="item">I implemented the software stack for securely provisioning the identity key and other keys on the Secure Enclave for the A9, A9X, A10, and S2 chips. I also had the opportunity to work on the TRNG, PKA, AES, and SHA2 device drivers. I took some of my learnings into a new key provisioning framework, which was eventually used to enable Apple authorized service providers to perform secure screen replacements (thereby improving worldwide repair capabilities and driving down wait times).</span>
+                  <span class="item"><strong>Built 0-to-1 platform and blocking CI:</strong> led the platform from concept to a working prototype on emulator and simulator environments (hardware-enforced isolation, IPC APIs, app/driver workflows, onboarding docs), mentored a PhD intern, and enabled blocking emulator-based presubmit/postsubmit CI.</span>
                 
               </li>
-            <br>
-              <li>
+            
+              <li class="mb-1">
                 
-                  <span class="item">During the annual Week-of-Code events, I proposed and prototyped ideas that were later productized as <a href="https://support.apple.com/en-us/HT212614" rel="external nofollow noopener" target="_blank">iCloud Private Relay</a> and <a href="https://support.apple.com/en-us/HT211303" rel="external nofollow noopener" target="_blank">iMessage thread reply</a>. I occasionally contributed to the public-facing iOS Security guides. I also worked on some other products that I cannot talk about here.</span>
+                  <span class="item"><strong>Owned performance characterization and cross-org alignment:</strong> benchmarked latency and memory footprint (CoreMark, RTOS microbenchmarks, and production workloads) against peer RTOSes and TEEs, rewriting kernel/userspace code for review data; ran three technical workshops and pitched to Google Research, Silicon, Pixel, and Cloud.</span>
+                
+              </li>
+            
+              <li class="mb-1">
+                
+                  <span class="item"><strong>People leadership:</strong> manage a team through OKRs, design/code reviews, AI-workflow coaching, check-ins, compensation, and hiring, with 100% favorable (top-rated) manager-survey results.</span>
                 
               </li>
             
@@ -250,17 +273,113 @@
     
       <li class="list-group-item">
         <div class="row">
-          <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
             
-              <strong>AUS</strong>, Sharjah<br>
+              <strong>Facebook Reality Labs (Meta)</strong>, Burlingame, CA<br>
             
             
-              <strong>Research Engineer</strong>
+              <strong>Staff Software Engineer</strong>
               <br>
             
           </div>
           
-            <div class="col-xs-2 cl-sm-2 col-md-2 text-center" style="width: 75px;">
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
+              <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
+                Jan 2021–Jul 2022
+              </span>
+            </div>
+          
+        </div>
+
+        
+        
+          <ul class="items mt-2 mb-1">
+            
+              <li class="mb-1">
+                
+                  <span class="item">Helped set technical direction of the Android Service Foundations (AR/VR) team on memory footprint, security, and developer experience; authored a proposal to architect and deploy a new OS.</span>
+                
+              </li>
+            
+          </ul>
+        
+        
+      </li>
+    
+      <li class="list-group-item">
+        <div class="row">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+            
+              <strong>Apple</strong>, Cupertino, CA<br>
+            
+            
+              <strong>Senior Software Engineer, Core OS</strong>
+              <br>
+            
+          </div>
+          
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
+              <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
+                Feb 2014–Jan 2021
+              </span>
+            </div>
+          
+        </div>
+
+        
+          <p class="mt-2 mb-2 text-muted">XNU and L4 kernels, drivers, power, memory, performance, storage, and platform security for an ecosystem of 1B+ devices (iPhone, iPad, Mac, Apple TV, Apple Watch, and HomePod).</p>
+        
+        
+          <ul class="items mt-2 mb-1">
+            
+              <li class="mb-1">
+                
+                  <span class="item"><strong>Architected and led a <a href="https://support.apple.com/guide/security/volume-encryption-with-filevault-sec4c6dc1b6e/1/web/1" rel="external nofollow noopener" target="_blank">scalable</a>, fault-tolerant, multi-user, multi-OS anti-replay storage stack</strong> spanning the <a href="https://support.apple.com/guide/security/the-secure-enclave-sec59b0b31ff/1/web/1" rel="external nofollow noopener" target="_blank">Secure Enclave</a> and application processor (7+ engineers across 5+ teams), protecting user data including biometrics and Apple Pay.</span>
+                
+              </li>
+            
+              <li class="mb-1">
+                
+                  <span class="item"><strong>Championed a new secure storage IC:</strong> co-defined its architecture, interface, and security with Silicon Engineering; led a team of three to ship drivers, replay-safe wear leveling, and factory test support.</span>
+                
+              </li>
+            
+              <li class="mb-1">
+                
+                  <span class="item"><strong>Prototyped Week-of-Code ideas</strong> later productized as <strong><a href="https://support.apple.com/en-us/102602" rel="external nofollow noopener" target="_blank">iCloud Private Relay</a></strong> and <strong><a href="https://support.apple.com/en-us/104974" rel="external nofollow noopener" target="_blank">iMessage threaded replies</a></strong>; contributed to the public iOS Security Guide.</span>
+                
+              </li>
+            
+              <li class="mb-1">
+                
+                  <span class="item">Reworked iOS boot, shutdown, and restore (tethered and OTA) flows to migrate the installed base to the new storage stack, and integrated cryptographic effacement into <a href="https://support.apple.com/guide/personal-safety/restore-device-to-factory-settings-ips4603248a8/web" rel="external nofollow noopener" target="_blank">“Erase All Content and Settings.”</a></span>
+                
+              </li>
+            
+              <li class="mb-1">
+                
+                  <span class="item">Implemented <strong>device identity-key provisioning</strong> (FIPS-certified TRNG) for A9, A9X, A10, and S2 SoCs; contributed to TRNG, PKA, AES, and SHA2 drivers; applied the learnings to a provisioning framework enabling Apple Authorized Service Providers to perform secure screen replacements worldwide, cutting repair wait times.</span>
+                
+              </li>
+            
+          </ul>
+        
+        
+      </li>
+    
+      <li class="list-group-item">
+        <div class="row">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+            
+              <strong>American University of Sharjah</strong>, Sharjah, UAE<br>
+            
+            
+              <strong>Research Engineer, UAV Autopilot</strong>
+              <br>
+            
+          </div>
+          
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
               <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
                 Nov 2010–Jul 2012
               </span>
@@ -270,17 +389,76 @@
 
         
         
-          <ul class="items">
-            <br>
-              <li>
+          <ul class="items mt-2 mb-1">
+            
+              <li class="mb-1">
                 
-                  <span class="item">Our group was trying to take a research autopilot system for a small-scale fixed-wing aircraft to production. As the only embedded systems engineer on the team, I worked on pretty much everything, including circuit design, SMD soldering, firmware development, sensor calibration/signal conditioning, power supply design, RF transceiver UART interface, Simulink modeling, embedded MATLAB scripts, s-functions, and Stateflow charts.</span>
+                  <span class="item"><strong>Sole embedded engineer</strong> taking a fixed-wing UAV autopilot toward production: designed flight-computer (MPC555), power, INS, and ground-station hardware and firmware for a 90 g, 4 W stack benchmarked against Kestrel.</span>
                 
               </li>
-            <br>
-              <li>
+            
+              <li class="mb-1">
                 
-                  <span class="item">We added features such as runtime PID-gains/waypoint update, manual override, waypoint navigation, pitch hold, bank angle hold, heading hold, altitude hold and airspeed hold. We regularly used MIL, SIL, and HIL simulation (using dSPACE 1103 systems) to help with rapid prototyping</span>
+                  <span class="item"><strong>Built the INS sensing chain:</strong> 3-axis MEMS gyros and accelerometers, magnetometer, pressure sensors for altitude and airspeed, and an altimeter, with per-sensor calibration, temperature compensation, and signal conditioning, feeding a GPS/INS Kalman filter; calibrated airspeed against a commercial autopilot in lieu of a wind tunnel.</span>
+                
+              </li>
+            
+              <li class="mb-1">
+                
+                  <span class="item"><strong>Autopilot control &amp; validation:</strong> with control engineers, developed Simulink/Stateflow autopilot models (waypoint navigation; PID and fuzzy gain-scheduled attitude, heading, altitude, and airspeed hold; manual override; link/GPS-loss and low-battery failsafes); generated DO-178C-compliant flight code and validated it via MIL/SIL/HIL (dSPACE).</span>
+                
+              </li>
+            
+              <li class="mb-1">
+                
+                  <span class="item">Wrote a packet-based telemetry protocol synchronized within milliseconds for a sub-0.2 s pilot-response target.</span>
+                
+              </li>
+            
+          </ul>
+        
+        
+      </li>
+    
+</ul>
+
+                  
+                  </div>
+                </div>
+              
+                <div class="card mt-3 p-3">
+                  <h3 class="card-title font-weight-medium">Earlier Experience &amp; Selected Projects</h3>
+                  <div>
+                  
+                    <ul class="card-text font-weight-light list-group list-group-flush">
+    
+      <li class="list-group-item">
+        <div class="row">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+            
+              <strong>Qualcomm</strong>, San Diego, CA<br>
+            
+            
+              <strong>Software Engineering Intern</strong>
+              <br>
+            
+          </div>
+          
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
+              <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
+                May 2013–Aug 2013
+              </span>
+            </div>
+          
+        </div>
+
+        
+        
+          <ul class="items mt-2 mb-1">
+            
+              <li class="mb-1">
+                
+                  <span class="item">Designed an on-device motion-state estimator (C++, POSIX threads) that combines a sensitive and an accurate motion detector into no/weak/strong motion states, used to gate Wi-Fi scans for indoor positioning (GTP-WiFi), reducing power and location jitter.</span>
                 
               </li>
             
@@ -291,90 +469,37 @@
     
       <li class="list-group-item">
         <div class="row">
-          <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+            
+              <strong>North Carolina State University</strong>, Raleigh, NC<br>
             
             
-              <strong>Higher Education Work</strong>
+              <strong>Graduate Projects &amp; Research Assistant</strong>
               <br>
             
           </div>
+          
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
+              <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
+                Sep 2012–Dec 2013
+              </span>
+            </div>
           
         </div>
 
         
         
-          <ul class="items">
-            <br>
-              <li>
+          <ul class="items mt-2 mb-1">
+            
+              <li class="mb-1">
                 
-                  <div class="row">
-                    <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
-                      <strong>Qualcomm</strong>, San Diego<br>
-                      <strong>Software Engineering Intern</strong>
-                    </div>
-                    
-                      <div class="col-xs-2 cl-sm-2 col-xs-2 text-center" style="width: 75px;">
-                        <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
-                          May 2013–Aug 2013
-                        </span>
-                      </div>
-                    
-                    <ul class="subitems">
-                    
-                      <br><li><span class="subitem">I worked with the Global Terrestrial Positioning (GTP) Wi-Fi team on an indoor positioning project, where I prototyped a motion state estimator algorithm.</span></li>
-                    
-                    </ul>
-                  </div>
+                  <span class="item"><strong>Edge performance &amp; GPUs:</strong> 15× N-body speedup on ARM Cortex-A8 via profiling, NEON SIMD assembly, and prefetching (PMU kernel module); CUDA 2D convolution optimized with shared memory; LLVM optimization passes; 3rd place at <a href="https://k45v.github.io/blog/2013/xcdc/">XCDC 2013</a> (kernel clock/PLL tuning on Snapdragon APQ8060 from 1.2 to 1.5 GHz).</span>
                 
               </li>
-            <br>
-              <li>
+            
+              <li class="mb-1">
                 
-                  <div class="row">
-                    <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
-                      <strong>North Carolina State University</strong>, Raleigh<br>
-                      <strong>Research Assistant</strong>
-                    </div>
-                    
-                      <div class="col-xs-2 cl-sm-2 col-xs-2 text-center" style="width: 75px;">
-                        <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
-                          Sep 2012–Apr 2013
-                        </span>
-                      </div>
-                    
-                    <ul class="subitems">
-                    
-                      <br><li><span class="subitem">Worked on reproducing failed executions from console log traces for Hadoop.</span></li>
-                    
-                    </ul>
-                  </div>
-                
-              </li>
-            <br>
-              <li>
-                
-                  <div class="row">
-                    <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
-                      <strong>Orion Racing India</strong>, Mumbai<br>
-                      <strong>Electronics Team Captain</strong>
-                    </div>
-                    
-                      <div class="col-xs-2 cl-sm-2 col-xs-2 text-center" style="width: 75px;">
-                        <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
-                          May 2009-Sep 2010
-                        </span>
-                      </div>
-                    
-                    <ul class="subitems">
-                    
-                      <br><li><span class="subitem">I led a team of six electronics engineers to develop a <a href="https://k45v.github.io/blog/2010/daq/">Data Acquisition Unit (DAQ)</a>, Color LCD based steering wheel display, <a href="https://k45v.github.io/blog/2010/switching-supplies/">power supply</a>, engine cooling control board, and <a href="https://k45v.github.io/blog/2010/wiring-diagrams/">electrical wiring harness</a> for a Formula SAE spec race car. We also created a project plan, budget, and secured sponsorships.</span></li>
-                    
-                      <br><li><span class="subitem">The DAQ captures data from 18 sensors (accelerometer, inductive proximity sensors, various resistor based sensors), GPS (over UART), and RTC (over I2C), and logs them to a MMC/SD card (over SPI). Critical data is relayed from DAQ to Color LCD via CAN bus. We used 4th order Sallen key based filters along with transient voltage suppressors to suppress noise and prevent aliasing.</span></li>
-                    
-                      <br><li><span class="subitem">After the Formula Student Germany event, our group didn’t feel like we were quite done, so we brought up an electric race car prototype using 18kW PMDC motor in a month.</span></li>
-                    
-                    </ul>
-                  </div>
+                  <span class="item"><strong>Research Assistant (DANCE group):</strong> worked on reproducing failed executions from console log traces for Hadoop.</span>
                 
               </li>
             
@@ -383,7 +508,48 @@
         
       </li>
     
-    </ul>
+      <li class="list-group-item">
+        <div class="row">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
+            
+              <strong>Orion Racing India (Formula Student)</strong>, Mumbai, India<br>
+            
+            
+              <strong>Electronics Team Captain</strong>
+              <br>
+            
+          </div>
+          
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
+              <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
+                May 2009–Sep 2010
+              </span>
+            </div>
+          
+        </div>
+
+        
+        
+          <ul class="items mt-2 mb-1">
+            
+              <li class="mb-1">
+                
+                  <span class="item">Led six engineers building the car's <a href="https://k45v.github.io/blog/2010/daq/">Data Acquisition Unit (DAQ)</a> (18 calibrated sensors logged at 36 Hz, 4th-order Sallen-Key anti-aliasing and moving-average filtering, GPS over UART, RTC over I²C, SD logging over SPI, automated cooling control), CAN-linked color LCD steering display, <a href="https://k45v.github.io/blog/2010/switching-supplies/">power supply</a>, <a href="https://k45v.github.io/blog/2010/wiring-diagrams/">wiring harness</a>, and electric gear shift.</span>
+                
+              </li>
+            
+              <li class="mb-1">
+                
+                  <span class="item">Top 8 of 78 international teams for “Most Innovative Use of Electronics” at <a href="https://www.formulastudent.de/fsg/" rel="external nofollow noopener" target="_blank">Formula Student Germany</a> 2010; built and tested an 18 kW electric race car prototype in a month.</span>
+                
+              </li>
+            
+          </ul>
+        
+        
+      </li>
+    
+</ul>
 
                   
                   </div>
@@ -393,28 +559,30 @@
                   <h3 class="card-title font-weight-medium">Education</h3>
                   <div>
                   
-                   <ul class="card-text font-weight-light list-group list-group-flush">
+                    <ul class="card-text font-weight-light list-group list-group-flush">
     
       <li class="list-group-item">
         <div class="row">
-          <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
             
-              <strong>North Carolina State University</strong>, Raleigh<br>
+              <strong>North Carolina State University</strong>, Raleigh, NC<br>
             
             
-              <strong>Master of Science in Computer Engineering</strong>
+              <strong>M.S., Computer Engineering</strong>
                [ GPA 4.22/4.0 ]<br>
             
           </div>
           
-            <div class="col-xs-2 cl-sm-2 col-md-2 text-center" style="width: 75px;">
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
               <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
-                Aug 2012-Dec 2013
+                Aug 2012–Dec 2013
               </span>
             </div>
           
         </div>
 
+        
+          <p class="mt-2 mb-2 text-muted">Coursework: parallel architectures, OS, embedded Linux, GPGPU/vector architectures (CUDA), compilers (LLVM), device drivers.</p>
         
         
         
@@ -422,59 +590,51 @@
     
       <li class="list-group-item">
         <div class="row">
-          <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
+          <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
             
-              <strong>University of Mumbai</strong>, Mumbai<br>
+              <strong>University of Mumbai</strong>, Mumbai, India<br>
             
             
-              <strong>Bachelor of Electronics Engineering</strong>
-               [ First class ]<br>
+              <strong>B.E., Electronics Engineering</strong>
+               [ First Class ]<br>
             
           </div>
           
-            <div class="col-xs-2 cl-sm-2 col-md-2 text-center" style="width: 75px;">
+            <div class="col-xs-2 col-sm-2 col-md-2 text-center" style="width: 75px;">
               <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px;">
-                Jul 2006-May 2010
+                Jul 2006–May 2010
               </span>
             </div>
           
         </div>
 
         
+          <p class="mt-2 mb-2 text-muted">Electives: image processing, embedded systems, real-time processing.</p>
+        
         
         
       </li>
     
-    </ul>
+</ul>
 
                   
                   </div>
                 </div>
               
                 <div class="card mt-3 p-3">
-                  <h3 class="card-title font-weight-medium">Patents</h3>
-                  <div>
-                  
-                    <ul class="card-text font-weight-light list-group list-group-flush">
-    
-      <li class="list-group-item">Kumar Saurav et al., <a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10320563" rel="external nofollow noopener" target="_blank">Cryptographic entropy tree</a>, 10320563, filed September 2016</li>
-    
-</ul>
-                  
-                  </div>
-                </div>
-              
-                <div class="card mt-3 p-3">
-                  <h3 class="card-title font-weight-medium">Papers</h3>
+                  <h3 class="card-title font-weight-medium">Patent &amp; Publications</h3>
                   <div>
                   
                     <ul class="card-text font-weight-light list-group list-group-flush">
     
       <li class="list-group-item">
-<a href="https://k45v.github.io/assets/pdf/gpgpusim.pdf">Extending Cache Replacement Policies of GPGPU-Sim</a> (SRRIP, BRRIP, LFU), April 2013</li>
+<strong>US Patent 10,320,563:</strong> Kumar Saurav et al., <a href="https://patents.google.com/patent/US10320563B2/en" rel="external nofollow noopener" target="_blank">“Cryptographic entropy tree”</a> (Apple; filed September 2016).</li>
     
       <li class="list-group-item">
-<a href="https://k45v.github.io/assets/pdf/scheduling.pdf">An Overview of Scheduling Policies Targeted at Improving Performance/Efficiency in Multi-cores</a>, March 2013</li>
+<a href="https://k45v.github.io/assets/pdf/gpgpusim.pdf">“Extending Cache Replacement Policies of GPGPU-Sim”</a> (SRRIP, BRRIP, LFU), April 2013.</li>
+    
+      <li class="list-group-item">
+<a href="https://k45v.github.io/assets/pdf/scheduling.pdf">“An Overview of Scheduling Policies Targeted at Improving Performance/Efficiency in Multi-cores,”</a> March 2013.</li>
     
 </ul>
                   
@@ -487,19 +647,26 @@
                   
                     <ul class="card-text font-weight-light list-group list-group-flush">
     
-      <li class="list-group-item">Second place in Hack the Q, hackathon at Qualcomm, San Diego, 2013.</li>
+      <li class="list-group-item">
+<strong>2nd place, Hack the Q:</strong> Qualcomm hackathon, San Diego (2013).</li>
     
-      <li class="list-group-item">Third place at XCDC (<a href="https://k45v.github.io/blog/2013/xcdc/">eXtreme Computer Design Competition</a>) 2013 (made kernel modifications to overclock the Dragonboard for speedup).</li>
+      <li class="list-group-item">
+<strong>3rd place, <a href="https://k45v.github.io/blog/2013/xcdc/">XCDC</a> (eXtreme Computer Design Competition):</strong> kernel clock/PLL tuning on Snapdragon APQ8060 from 1.2 to 1.5 GHz (2013).</li>
     
-      <li class="list-group-item">Made it to the final 8 out of 78 international teams at <a href="https://www.formulastudent.de/fsg/" rel="external nofollow noopener" target="_blank">Formula Student Germany</a> 2010 for the “Most Innovative use of Electronics” award.</li>
+      <li class="list-group-item">
+<strong>Top 8 of 78 international teams, <a href="https://www.formulastudent.de/fsg/" rel="external nofollow noopener" target="_blank">Formula Student Germany</a>:</strong> “Most Innovative Use of Electronics” (2010).</li>
     
-      <li class="list-group-item">First position in Open Hardware project display, IEEE, Shah and Anchor College of Engineering, 2010.</li>
+      <li class="list-group-item">
+<strong>1st place, Open Hardware project display:</strong> IEEE, Shah and Anchor College of Engineering (2010).</li>
     
-      <li class="list-group-item">Narotam Sekhsaria foundation scholarship for academic excellence, 2009.</li>
+      <li class="list-group-item">
+<strong>Narotam Sekhsaria Foundation Scholarship:</strong> academic excellence (2009).</li>
     
-      <li class="list-group-item">Second place in autonomous robotics, IEEE, Shah and Anchor College of engineering, 2008.</li>
+      <li class="list-group-item">
+<strong>2nd place, Autonomous Robotics:</strong> IEEE, Shah and Anchor College of Engineering (2008).</li>
     
-      <li class="list-group-item">Full tuition waiver in eleventh and twelfth grade due to academic excellence.</li>
+      <li class="list-group-item">
+<strong>Full tuition waiver:</strong> 11th and 12th grade academic excellence.</li>
     
 </ul>
                   
