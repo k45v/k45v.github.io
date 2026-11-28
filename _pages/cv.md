@@ -5,5 +5,5 @@ title: cv
 nav: true
 nav_order: 3
 cv_pdf: cv.pdf
-description: Last updated March 10, 2023
+description: Last updated November 2026
 ---

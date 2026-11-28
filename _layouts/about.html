@@ -6,9 +6,9 @@ layout: default
       <div class="post">
         <header class="post-header">
           <h1 class="post-title">
-           {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }} {{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
+           {% if site.title == "blank" -%}<span class="font-weight-bold">{{ site.first_name }}</span> {% if site.middle_name %}{{ site.middle_name }} {% endif %}{{ site.last_name }}{%- else -%}{{ site.title }}{%- endif %}
           </h1>
-          <p class="desc">{{ page.subtitle }}</p>
+          {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
         </header>
 
         <article>
@@ -23,10 +23,11 @@ layout: default
                 {%- assign profile_image_class = "img-fluid z-depth-1 rounded" -%}
               {% endif %}
 
+              {%- capture profile_alt -%}{{ site.first_name }} {{ site.last_name }}{%- endcapture -%}
               {% include figure.html
               path=profile_image_path
               class=profile_image_class
-              alt=page.profile.image -%}
+              alt=profile_alt -%}
             {% endif -%}
             {%- if page.profile.address %}
             <div class="address">
