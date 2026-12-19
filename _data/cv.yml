@@ -1,0 +1,128 @@
+- title: Summary
+  contents: >-
+    Systems technical leader with 14+ years of experience across silicon, OS, and firmware for
+    physical devices at scale: Apple's 1B+ devices (iPhone, Apple Watch, HomePod, Mac), Google
+    Pixel silicon, and a UAV autopilot. I enjoy bringing research and 0-to-1 platforms to
+    production; I set multi-year technical direction, align research, hardware, and software teams
+    from concept to launch, and stay hands-on in code, performance data, and AI-assisted workflows.
+    My background spans constrained-hardware systems, embedded sensing and control, HW/SW co-design,
+    and secure on-device platforms.
+
+- title: Core Expertise
+  type: map
+  contents:
+    - name: System software
+      value: OS kernels (XNU, L4, Linux), embedded OS, firmware, device drivers, IPC and shared memory, boot/shutdown and OTA/restore flows
+    - name: Sensing & control
+      value: INS sensor front end (MEMS IMU, magnetometer, pressure, altimeter), calibration, filtering; low-power on-device motion-state classification; PID/fuzzy and closed-loop cooling/actuation control, DO-178C-compliant code gen, MIL/SIL/HIL; 18-sensor DAQ
+    - name: Compute & perf.
+      value: Custom silicon (secure storage IC); heterogeneous SoCs (AP, co-processors, accelerators); ARM (Apple A9–A10/S2, Snapdragon, Cortex-A8/NEON, Cortex-A32), PowerPC MPC555; constrained-edge power/latency/memory budgeting, profiling (perf, PMU), CUDA, OpenMP, LLVM
+    - name: AI-assisted eng.
+      value: LLM/agentic workflows for microarchitecture-spec and kernel code review and multi-year codebase analysis; rapid prototyping; cross-org technical roadmaps
+    - name: Security & identity
+      value: Hardware roots of trust, secure enclaves, multi-user anti-replay storage, key provisioning, hardware-enforced isolation, cross-core SoC threat modeling
+    - name: Languages & buses
+      value: C, C++, Python, ARM assembly, MATLAB/Simulink/Stateflow; CAN, SPI, I²C, UART
+
+- title: Experience
+  type: time_table
+  contents:
+    - title: Software Engineering Manager
+      institution: Google
+      city: Mountain View, CA
+      year: Jul 2022–Present
+      text: Lead a 0-to-1 embedded platform software effort and team at the HW/SW boundary of Pixel SoCs.
+      description:
+        - <strong>Set multi-year technical direction:</strong> authored the three-year roadmap for a 0-to-1 security-focused technology effort; aligned firmware, verification, and simulator teams in Mountain View and Bangalore and defined the process to open-source a subset of the work.
+        - <strong>Built 0-to-1 platform and blocking CI:</strong> led the platform from concept to a working prototype on emulator and simulator environments (hardware-enforced isolation, IPC APIs, app/driver workflows, onboarding docs), mentored a PhD intern, and enabled blocking emulator-based presubmit/postsubmit CI.
+        - <strong>Owned performance characterization and cross-org alignment:</strong> benchmarked latency and memory footprint (CoreMark, RTOS microbenchmarks, and production workloads) against peer embedded RTOSes, rewriting kernel/userspace code for review data; ran three technical workshops and pitched to Google Research, Silicon, and Pixel.
+        - <strong>People leadership:</strong> manage a team through OKRs, design/code reviews, AI-workflow coaching, check-ins, compensation, and hiring, with 100% favorable (top-rated) manager-survey results.
+
+    - title: Staff Software Engineer
+      institution: Facebook Reality Labs (Meta)
+      city: Burlingame, CA
+      year: Jan 2021–Jul 2022
+      description:
+        - Helped set technical direction of the Android Service Foundations (AR/VR) team on memory footprint, security, and developer experience; authored a proposal to architect and deploy a new OS.
+
+    - title: Senior Software Engineer, Core OS
+      institution: Apple
+      city: Cupertino, CA
+      year: Feb 2014–Jan 2021
+      text: XNU/L4 kernels, drivers, power, memory, storage, and security across 1B+ devices (iPhone, Apple Watch, HomePod, Mac).
+      description:
+        - <strong>Architected and led a fault-tolerant, multi-user, multi-OS <a href="https://support.apple.com/guide/security/volume-encryption-with-filevault-sec4c6dc1b6e/1/web/1">hardware-backed anti-replay storage stack</a></strong> spanning the <a href="https://support.apple.com/guide/security/the-secure-enclave-sec59b0b31ff/1/web/1">Secure Enclave</a> and application processor (7+ engineers across 5+ teams), enforcing multi-user privacy and personal and biometric data isolation across shared and personal devices (including Apple Pay and full macOS volumes).
+        - <strong>Championed a new secure storage IC:</strong> co-defined its architecture, interface, and security with Silicon Engineering; led a team of three to ship drivers, replay-safe wear leveling, and factory test support.
+        - <strong>Prototyped Week-of-Code ideas</strong> later productized as <strong><a href="https://support.apple.com/en-us/102602">iCloud Private Relay</a></strong> and <strong><a href="https://support.apple.com/en-us/104974">iMessage threaded replies</a></strong>; contributed to the public iOS Security Guide.
+        - Reworked iOS boot, shutdown, and restore (tethered and OTA) flows to migrate the installed base to the new storage stack, and integrated cryptographic effacement into <a href="https://support.apple.com/guide/personal-safety/restore-device-to-factory-settings-ips4603248a8/web">“Erase All Content and Settings.”</a>
+        - Implemented <strong>device identity-key provisioning</strong> (FIPS-certified TRNG) for A9, A9X, A10, and S2 (Apple Watch) SoCs; contributed to TRNG, PKA, AES, and SHA2 drivers; applied the learnings to a provisioning framework enabling Apple Authorized Service Providers to perform secure screen replacements worldwide, cutting repair wait times.
+
+    - title: Research Engineer, UAV Autopilot
+      institution: American University of Sharjah
+      city: Sharjah, UAE
+      year: Nov 2010–Jul 2012
+      description:
+        - "<strong>Sole embedded engineer</strong> taking a fixed-wing UAV autopilot toward production: designed flight-computer (MPC555), power, INS, and ground-station hardware and firmware for a 90 g, 4 W stack benchmarked against Kestrel."
+        - <strong>Built the INS sensing chain:</strong> 3-axis MEMS gyros and accelerometers, magnetometer, pressure sensors for altitude and airspeed, and an altimeter, with per-sensor calibration, temperature compensation, and signal conditioning, feeding a GPS/INS Kalman filter; calibrated airspeed against a commercial autopilot in lieu of a wind tunnel.
+        - <strong>Autopilot control &amp; validation:</strong> with control engineers, developed Simulink/Stateflow autopilot models (waypoint navigation; PID and fuzzy gain-scheduled attitude, heading, altitude, and airspeed hold; manual override; link/GPS-loss and low-battery failsafes); generated DO-178C-compliant flight code and validated it via MIL/SIL/HIL (dSPACE).
+        - Wrote a packet-based telemetry protocol synchronized within milliseconds for a sub-0.2 s pilot-response target.
+
+- title: Earlier Experience & Selected Projects
+  type: time_table
+  contents:
+    - title: Software Engineering Intern
+      institution: Qualcomm
+      city: San Diego, CA
+      year: May 2013–Aug 2013
+      description:
+        - Designed an on-device motion-state estimator (C++, POSIX threads) that combines a sensitive and an accurate motion detector into no/weak/strong motion states, used to gate Wi-Fi scans for indoor positioning (GTP-WiFi), reducing power and location jitter.
+
+    - title: Graduate Projects & Research Assistant
+      institution: North Carolina State University
+      city: Raleigh, NC
+      year: Sep 2012–Dec 2013
+      description:
+        - <strong>Edge performance &amp; GPUs:</strong> 15× N-body speedup on ARM Cortex-A8 via profiling, NEON SIMD assembly, and prefetching (PMU kernel module); CUDA 2D convolution optimized with shared memory; LLVM optimization passes; 3rd place at <a href="https://k45v.github.io/blog/2013/xcdc/">XCDC 2013</a> (kernel clock/PLL tuning on Snapdragon APQ8060 from 1.2 to 1.5 GHz).
+        - <strong>Research Assistant (DANCE group):</strong> worked on reproducing failed executions from console log traces for Hadoop.
+
+    - title: Electronics Team Captain
+      institution: Orion Racing India (Formula Student)
+      city: Mumbai, India
+      year: May 2009–Sep 2010
+      description:
+        - Led six engineers building the car's <a href="https://k45v.github.io/blog/2010/daq/">Data Acquisition Unit (DAQ)</a> (18 calibrated sensors logged at 36 Hz, 4th-order Sallen-Key anti-aliasing and moving-average filtering, GPS over UART, RTC over I²C, SD logging over SPI, automated cooling control), CAN-linked color LCD steering display, <a href="https://k45v.github.io/blog/2010/switching-supplies/">power supply</a>, <a href="https://k45v.github.io/blog/2010/wiring-diagrams/">wiring harness</a>, and electric gear shift.
+        - Top 8 of 78 international teams for “Most Innovative Use of Electronics” at <a href="https://www.formulastudent.de/fsg/">Formula Student Germany</a> 2010; built and tested an 18 kW electric race car prototype in a month.
+
+- title: Education
+  type: time_table
+  contents:
+    - title: M.S., Computer Engineering
+      institution: North Carolina State University
+      city: Raleigh, NC
+      year: Aug 2012–Dec 2013
+      grade: GPA 4.22/4.0
+      text: "Coursework: parallel architectures, OS, embedded Linux, GPGPU/vector architectures (CUDA), compilers (LLVM), device drivers."
+    - title: B.E., Electronics Engineering
+      institution: University of Mumbai
+      city: Mumbai, India
+      year: Jul 2006–May 2010
+      grade: First Class
+      text: "Electives: image processing, embedded systems, real-time processing."
+
+- title: Patent & Publications
+  type: list
+  contents:
+    - <strong>US Patent 10,320,563:</strong> Kumar Saurav et al., <a href="https://patents.google.com/patent/US10320563B2/en">“Cryptographic entropy tree”</a> (Apple; filed September 2016).
+    - <a href="https://k45v.github.io/assets/pdf/gpgpusim.pdf">“Extending Cache Replacement Policies of GPGPU-Sim”</a> (SRRIP, BRRIP, LFU), April 2013.
+    - <a href="https://k45v.github.io/assets/pdf/scheduling.pdf">“An Overview of Scheduling Policies Targeted at Improving Performance/Efficiency in Multi-cores,”</a> March 2013.
+
+- title: Selected Awards
+  type: list
+  contents:
+    - <strong>2nd place, Hack the Q:</strong> Qualcomm hackathon, San Diego (2013).
+    - <strong>3rd place, <a href="https://k45v.github.io/blog/2013/xcdc/">XCDC</a> (eXtreme Computer Design Competition):</strong> kernel clock/PLL tuning on Snapdragon APQ8060 from 1.2 to 1.5 GHz (2013).
+    - <strong>Top 8 of 78 international teams, <a href="https://www.formulastudent.de/fsg/">Formula Student Germany</a>:</strong> “Most Innovative Use of Electronics” (2010).
+    - <strong>1st place, Open Hardware project display:</strong> IEEE, Shah and Anchor College of Engineering (2010).
+    - <strong>Narotam Sekhsaria Foundation Scholarship:</strong> academic excellence (2009).
+    - <strong>2nd place, Autonomous Robotics:</strong> IEEE, Shah and Anchor College of Engineering (2008).
+    - <strong>Full tuition waiver:</strong> 11th and 12th grade academic excellence.

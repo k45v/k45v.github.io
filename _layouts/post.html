@@ -1,0 +1,40 @@
+---
+layout: default
+---
+{%- assign year = page.date | date: "%Y" -%}
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-meta">{{ page.date | date: "%B %-d, %Y" }}</p>
+  </header>
+
+  {%- if page.redirect %}
+  <p>Redirecting to <a href="{{ page.redirect | relative_url }}">{{ page.title }}</a>…</p>
+  {%- else %}
+  <article class="post-content">
+    {%- if page.toc %}
+    <nav id="table-of-contents" class="toc" aria-label="Table of contents" hidden></nav>
+    {%- endif %}
+    <div id="markdown-content">
+      {{ content }}
+    </div>
+  </article>
+  {%- endif %}
+
+  <p class="post-tags">
+    <a href="{{ '/blog/?year=' | append: year | relative_url }}">
+      <svg class="inline-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      {{ year }}
+    </a>
+    {%- if page.categories and page.categories.size > 0 %}
+    <span class="sep">&middot;</span>
+    {%- for category in page.categories %}
+    {%- assign cat_slug = category | slugify -%}
+    <a href="{{ '/blog/?category=' | append: cat_slug | relative_url }}">
+      <svg class="inline-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+      {{ category }}
+    </a>
+    {%- endfor %}
+    {%- endif %}
+  </p>
+</div>

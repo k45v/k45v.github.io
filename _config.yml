@@ -1,0 +1,53 @@
+title: Saurav Kumar
+first_name: Saurav
+last_name: Kumar
+author: Saurav Kumar
+description: Saurav Kumar — Systems Technical Leader across silicon, OS, firmware, HW/SW co-design, embedded sensing & control, and secure on-device platforms.
+keywords: systems software, embedded systems, on-device platforms, robotics, sensing and control, hardware software co-design, firmware
+
+lang: en
+url: https://k45v.github.io
+baseurl: ""
+icon: pcb.jpg
+og_image: https://k45v.github.io/assets/img/prof_pic.jpeg
+
+# Contact & profiles (email is HTML-entity encoded to deter basic scrapers)
+email_encoded: "&#107;&#117;&#109;&#97;&#114;&#115;&#97;&#117;&#114;&#97;&#118;&#64;&#108;&#105;&#118;&#101;&#46;&#99;&#111;&#109;"
+linkedin_username: linkkumar
+goodreads_username: k45v
+google_site_verification: xRlThgNzCzfRY8XKsahsru2gLV-Cc284pbsdHHnr2oY
+
+# Blog
+permalink: /blog/:year/:title/
+latest_posts_limit: 5
+display_categories:
+  - booknotes
+  - Circuit Design
+  - Embedded Systems
+  - FSAE
+  - Linux
+  - Papers
+  - Parallel Computing
+
+# Jekyll (100% native GitHub Pages compatible)
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+
+defaults:
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false

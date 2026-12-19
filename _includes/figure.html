@@ -1,0 +1,12 @@
+<figure>
+  <img
+    src="{{ include.path | relative_url }}"
+    {% if include.class %}class="{{ include.class }}"{% endif %}
+    alt="{{ include.alt | default: include.caption | default: '' | strip | escape }}"
+    {% if include.title %}title="{{ include.title | escape }}"{% endif %}
+    {% if include.zoomable %}data-zoomable{% endif %}
+    loading="lazy"
+    decoding="async"
+  >
+  {% if include.caption %}<figcaption class="caption">{{ include.caption | strip }}</figcaption>{% endif %}
+</figure>
